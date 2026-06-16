@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "TrainingRequestAPI": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:47939;http://localhost:47940"
+    }
+  }
+}
